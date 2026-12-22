@@ -42,7 +42,7 @@
 ) = {
   let main_color = main_color
   set document(author: author, title: author + " - " + title)
-  set page(numbering: none)
+  /* set page(numbering: none) */
   set text(font: "Latin Modern Sans", lang: "fr", fallback: true, size: 10pt)
   show math.equation: set text(weight: 400)
 

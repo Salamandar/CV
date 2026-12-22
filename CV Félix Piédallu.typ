@@ -2,7 +2,7 @@
 
 #let moderncv_lightblue = rgb(52, 116, 179)
 
-#set page(margin: (top: 2.5cm, bottom: 1.1cm, left: 2cm, right: 2cm))
+/* #set page(margin: (top: 2.5cm, bottom: 1.1cm, left: 2cm, right: 2cm)) */
 
 #show: project.with(
   author: "Félix Piédallu",
@@ -17,10 +17,23 @@
 = Réalisations techniques
 
 #cventry(
+  start: 2025,
+  end: 2027,
+  duration: [2 ans -- Freelance],
+  place: "Semalibre + Schneider Electric",
+  role: [Développement de plateforme Yocto],
+)[
+  - Développement Yocto, kernel Linux, U-Boot
+  - Déboggage et développement de driver kernel SPI sur AM64x
+  - _Rebase_ kernel Linux
+  - _Bring-up_ de cartes d'évaluation basées AM64x
+]
+
+#cventry(
   start: 2024,
   end: 2025,
   duration: [1 an -- Freelance],
-  place: "Syslinbit + Semtech",
+  place: "Semalibre + Semtech",
   role: [Développement Zephyr],
 )[
   - Portage de la stack LoRaWAN Basics Modem sur Zephyr
@@ -32,7 +45,7 @@
   end: 2024,
   duration: [1 an -- Freelance],
   role: [Conception Linux embarqué],
-  place: "Syslinbit + Schneider",
+  place: "Semalibre + Schneider Electric",
   city: "Grenoble",
 )[
   - _Bring-up_ U-Boot et Linux dans un environnement embarqué et _rebase_ Linux
@@ -41,10 +54,9 @@
 
 #cventry(
   start: 2023,
-  end: "…",
   duration: "Freelance",
   role: [Conception carte électronique],
-  place: "Syslinbit + Enerbee",
+  place: "Semalibre + Enerbee",
   city: "Grenoble",
 )[
   - Spécification, conception et réalisation d'une carte électronique alimentée sur batterie
